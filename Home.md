@@ -1,5 +1,10 @@
 Welcome to the Qgridder wiki!
 
+```js
+$('#frame').sly('method' [, arguments... ] );
+```
+
+
 With this Qgis plugin, you can : 
 
 * Build new grids
