@@ -8,9 +8,10 @@ With this Qgis plugin, you can :
 * Refine grids following topology rules of
 
 1. Modflow (regular grids)
-
-![Grid refinement Modflow](wiki/fig/grid_refinement_modflow.png)
-
 2. Newsam (nested grids with max 2 neighbors / border )
 
 ![Grid refinement Modflow](wiki/fig/grid_refinement_modflow.png)
+
+
+
+![Grid refinement Modflow](wiki/fig/grid_refinement_newsam.png)
