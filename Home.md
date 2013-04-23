@@ -12,6 +12,6 @@ With this Qgis plugin, you can :
 
 ![Grid refinement Modflow](wiki/fig/grid_refinement_modflow.png)
 
-
-
 ![Grid refinement Modflow](wiki/fig/grid_refinement_newsam.png)
+
+Just follow [installation instructions](https://github.com/apryet/Qgridder/wiki/Installation)
