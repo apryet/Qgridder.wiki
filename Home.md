@@ -2,13 +2,13 @@ Welcome to the Qgridder wiki!
 
 With this Qgis plugin, you can : 
 
-* Build new grids
+* **Build new grids**
 ![Grid construction](wiki/fig/grid_construction.png)
 
-* Refine grids following topology rules of
+* **Refine grids following topology rules of**
 
-1. Modflow (regular grids)
-2. Newsam (nested grids with max 2 neighbors / border )
+1. _Modflow_ (regular grids)
+2. _Newsam_ (nested grids with max 2 neighbors / border )
 
 ![Grid refinement Modflow](wiki/fig/grid_refinement_modflow.png)
 
