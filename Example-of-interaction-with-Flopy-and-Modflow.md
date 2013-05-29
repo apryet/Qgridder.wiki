@@ -10,6 +10,8 @@
 
 Start Qgis and make a grid fitting the extent of the island (Santa Cruz, Galapagos).
 
+![Grid construction](wiki/fig/qgridder_snapshot1.png)
+
 # Pre-processing with Flopy from the Qgis console
 
 Open the Qgis python console with the menu Plugins / Python Console.
