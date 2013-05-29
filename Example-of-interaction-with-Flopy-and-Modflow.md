@@ -14,7 +14,7 @@ Start Qgis and make a grid fitting the extent of the island (Santa Cruz, Galapag
 
 Open the Qgis python console with the menu Plugins / Python Console.
 
-'''
+```
 # Load python package
 import numpy as np 
 import matplotlib.pyplot as plt
@@ -22,20 +22,20 @@ import os
 import time
 import sys
 
-\# path to flopy source code 
+# path to flopy source code 
 sys.path.append('/Users/apryet/Programmes/flopy/svn/')
-\# load flopy
+# load flopy
 from flopy2.modflow import *
 from flopy2.utils import *
 import qgridder_utils
 
-\# add path to Qgirdder source code
+# add path to Qgirdder source code
 sys.path.append('/Users/apryet/Programmes/PyQgis/Qgridder/')
 
-\# set current directory
+# set current directory
 os.chdir('/Users/apryet/Programmes/flopy/test')
 
-'''
+```
 
 
 
