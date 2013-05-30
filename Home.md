@@ -1,11 +1,11 @@
 Welcome to the Qgridder wiki!
 
-With this Qgis plugin, you can : 
+## With this Qgis plugin, you can : 
 
-** **Build new grids**
+# **Build new grids**
 ![Grid construction](wiki/fig/grid_construction.png)
 
-** **Refine grids following topology rules of**
+# **Refine grids following topology rules of**
 
 * _Modflow_ (regular grids)
 
