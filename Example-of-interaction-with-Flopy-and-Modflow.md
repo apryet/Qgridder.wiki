@@ -4,7 +4,7 @@
 
 ## Requirements  :
 * Download and install [Qgis 1.8](http://www.qgis.org/) 
-* Download and install [Qgridder](https://github.com/apryet/Qgridder) 
+* Download and install [Qgridder](wiki/Installation) 
 * Download [Flopy](http://code.google.com/p/flopy/) 
 * Download the example dataset [here](https://github.com/apryet/Qgridder/wiki/demo_flopy_qgis.zip).
 
