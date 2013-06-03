@@ -5,12 +5,12 @@
 You can download the [dataset with python scripts](demo_flopy_qgis.zip) and follow the instructions below.
 
 ## Requirements  :
-* Download and install [Qgis 1.8](http://www.qgis.org/) 
-* Download and install [Qgridder](wiki/Installation) 
-* Download [Flopy](http://code.google.com/p/flopy/) 
-* Download the example dataset [here](demo/demo_flopy_qgis.zip).
+* [Qgis 1.8](http://www.qgis.org/) 
+* [Qgridder](wiki/Installation) 
+* [Flopy](http://code.google.com/p/flopy/) 
+* [The example dataset](demo/demo_flopy_qgis.zip).
 
-There is no need to install an independent python distribution. Qgis contains its own python distribution.
+There is no need to install an independent python distribution, Qgis contains its own.
 
 ## Grid construction
 
