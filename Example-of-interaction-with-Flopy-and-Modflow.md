@@ -8,7 +8,7 @@ You can download the [dataset with python scripts](demo_flopy_qgis.zip) and foll
 * [Qgis 1.8](http://www.qgis.org/) 
 * [Qgridder](Installation) 
 * [Flopy](http://code.google.com/p/flopy/) 
-* [The example dataset](demo/demo_flopy_qgis.zip).
+* [The example dataset](demo_flopy_qgis.zip).
 
 There is no need to install an independent python distribution, Qgis contains its own.
 
