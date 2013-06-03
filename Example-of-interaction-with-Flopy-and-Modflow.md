@@ -23,8 +23,6 @@ Go to the Qgridder "Pre-processing" tab. Check that "Model type" is set to "Modf
 1. IBOUND of active cells must be set to 1. In Qgis, open the menu Vector / Research Tools / Select by Location. Select features in the grid layer that intersect features in the island layer. Open the grid layer attribute table, start editing, and click the calculator icon. Check "Create new field",  set "Name" to IBOUND, "Type" to Whole number (integer), and "Width" to 10. Type 1 in the "expression" text box below. Click OK in the calculator, remain in the attribute table.
 2. IBOUND of inactive cells must be set to 0. From the grid attribute table, click "invert selection". Open the calculator, check "Update existing field" and set IBOUND of selected features to 0.
 
-![Grid construction](https://github.com/apryet/Qgridder/wiki/fig/tqgridder_snapshot1.png)
-
 ## Pre-processing with Flopy from the Qgis console
 
 ![image](https://github.com/apryet/Qgridder/wiki/fig/Qgridder_snapshot1.png)
@@ -80,5 +78,5 @@ cy = qgridder_utils.get_param(gridLayer, output_type = 'array', fieldName = 'CY'
 
 The result may be visualized with an animated gif. The python script is avaiable [here](wiki/demo/demo_flopy_qgis_anim_gif.py).
 
-![Grid construction](https://github.com/apryet/Qgridder/wiki/fig/tide_island.gif)
+![image](https://github.com/apryet/Qgridder/wiki/fig/tide_island.gif)
 
