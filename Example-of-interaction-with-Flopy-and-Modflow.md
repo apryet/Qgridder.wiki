@@ -27,7 +27,7 @@ Go to the Qgridder "Pre-processing" tab. Check that "Model type" is set to "Modf
 
 ## Pre-processing with Flopy from the Qgis console
 
-![image](https://github.com/apryet/Qgridder/wiki/fig/Qgridder_snapshot1.png)
+![image](https://github.com/apryet/Qgridder/wiki/fig/grid_construction.png)
 
 # Preprocessing with Flopy from the Qgis console
 
