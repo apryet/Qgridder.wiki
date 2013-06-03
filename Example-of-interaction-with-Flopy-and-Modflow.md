@@ -2,11 +2,13 @@
 
 [Flopy](http://code.google.com/p/flopy/) provides a python interface for the USGS [Modflow](http://water.usgs.gov/nrp/gwsoftware/modflow.html) model. In this example, we illustrate the potential of Qgridder as a Qgis based preprocessor for Flopy. We consider the propagation of the tidal signal in a theoretical island. The simulation is transient, sea level is imposed at the coast of the island.
 
+You can download the [dataset with python scripts](demo/demo_flopy_qgis.zip) and follow the instructions below.
+
 ## Requirements  :
 * Download and install [Qgis 1.8](http://www.qgis.org/) 
 * Download and install [Qgridder](wiki/Installation) 
 * Download [Flopy](http://code.google.com/p/flopy/) 
-* Download the example dataset [here](https://github.com/apryet/Qgridder/wiki/demo_flopy_qgis.zip).
+* Download the example dataset [here](demo/demo_flopy_qgis.zip).
 
 There is no need to install an independent python distribution. Qgis contains its own python distribution.
 
@@ -29,7 +31,7 @@ Go to the Qgridder "Pre-processing" tab. Check that "Model type" is set to "Modf
 
 # Preprocessing with Flopy from the Qgis console
 
-Subsequent pre-rocessing steps must be completed from the Qgis python console. Available from the menu Plugin / Python Console. The whole python script is available [here](wiki/demo/demo_flopy_qgis.py), but the principal Qgridder python commands are detailed hereafter.
+Subsequent pre-rocessing steps must be completed from the Qgis python console. Available from the menu Plugin / Python Console. The whole python script is available [here](demo/demo_flopy_qgis.py), but the principal Qgridder python commands are detailed hereafter.
 
 Before running the commands detailed hereafter, you must set a variable pointing to the grid layer. First select the grid layer in the layer list panel, and type : 
 
