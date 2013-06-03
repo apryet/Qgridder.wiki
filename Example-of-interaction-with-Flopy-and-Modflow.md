@@ -56,8 +56,9 @@ Following a flopy standard, delr and delc will be scalars for regular grid, list
 ### Get any layer parameter :
 
 This can be used to set any modflow distributed variable (IBOUND, TRANS, ...)
-
+```
 ibound = qgridder_utils.get_param(gridLayer, output_type = 'array', fieldName = 'IBOUND')
+```
 
 ### Get any list parameter : 
 
