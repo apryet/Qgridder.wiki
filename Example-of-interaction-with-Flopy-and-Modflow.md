@@ -27,7 +27,14 @@ Go to the Qgridder "Pre-processing" tab. Check that "Model type" is set to "Modf
 
 ![Grid construction](wiki/fig/qgridder_snapshot1.png)
 
+<<<<<<< HEAD
 ## Pre-processing with Flopy from the Qgis console
+=======
+
+![image](https://github.com/apryet/Qgridder/wiki/fig/Qgridder_snapshot1.png)
+
+# Pre-processing with Flopy from the Qgis console
+>>>>>>> 0f557d87fef426bcd241f33fc854d659942861ed
 
 Subsequent pre-processing steps must be completed from the Qgis python console. Available from the menu Plugin / Python Console. The whole python script is available [here](wiki/demo/demo_flopy_qgis.py), but the principal Qgridder python commands are detailed hereafter.
 
