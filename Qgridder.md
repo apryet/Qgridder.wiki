@@ -1,4 +1,4 @@
-Welcome to the Qgridder wiki!
+
 
 To **install Qgridder**, see [installation instructions](wiki/Installation)
 
