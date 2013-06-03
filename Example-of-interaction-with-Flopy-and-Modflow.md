@@ -2,7 +2,7 @@
 
 [Flopy](http://code.google.com/p/flopy/) provides a python interface for the USGS [Modflow](http://water.usgs.gov/nrp/gwsoftware/modflow.html) model. In this example, we illustrate the potential of Qgridder as a Qgis based pre-processor for Flopy. We consider the propagation of the tidal signal in a theoretical island. The simulation is transient, sea level is imposed at the coast of the island.
 
-![Grid construction](wiki/fig/qgridder_snapshot1.png)
+![Grid construction](https://github.com/apryet/Qgridder/wiki/fig/tide_island.gif)
 
 ## Requirements  :
 * Download and install [Qgis 1.8](http://www.qgis.org/) 
@@ -25,16 +25,13 @@ Go to the Qgridder "Pre-processing" tab. Check that "Model type" is set to "Modf
 1. IBOUND of active cells must be set to 1. In Qgis, open the menu Vector / Research Tools / Select by Location. Select features in the grid layer that intersect features in the island layer. Open the grid layer attribute table, start editing, and click the calculator icon. Check "Create new field",  set "Name" to IBOUND, "Type" to Whole number (integer), and "Width" to 10. Type 1 in the "expression" text box below. Click OK in the calculator, remain in the attribute table.
 2. IBOUND of inactive cells must be set to 0. From the grid attribute table, click "invert selection". Opend the calculator, check "Update existing field" and set IBOUND of selected features to 0.
 
-![Grid construction](wiki/fig/qgridder_snapshot1.png)
+![Grid construction](https://github.com/apryet/Qgridder/wiki/fig/tqgridder_snapshot1.png)
 
-<<<<<<< HEAD
 ## Pre-processing with Flopy from the Qgis console
-=======
 
 ![image](https://github.com/apryet/Qgridder/wiki/fig/Qgridder_snapshot1.png)
 
 # Pre-processing with Flopy from the Qgis console
->>>>>>> 0f557d87fef426bcd241f33fc854d659942861ed
 
 Subsequent pre-processing steps must be completed from the Qgis python console. Available from the menu Plugin / Python Console. The whole python script is available [here](wiki/demo/demo_flopy_qgis.py), but the principal Qgridder python commands are detailed hereafter.
 
