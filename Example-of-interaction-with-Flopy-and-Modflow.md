@@ -6,7 +6,7 @@
 * Download and install [Qgis 1.8](http://www.qgis.org/) 
 * Download and install [Qgridder](https://github.com/apryet/Qgridder) 
 * Download [Flopy](http://code.google.com/p/flopy/) 
-* Download the example dataset [here](wiki/demo_flopy_qgis.zip).
+* Download the example dataset [here](https://github.com/apryet/Qgridder/wiki/demo_flopy_qgis.zip).
 
 There is no need to install an independent python distribution. Qgis contains its own python distribution.
 
