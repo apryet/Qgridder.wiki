@@ -76,7 +76,7 @@ cy = qgridder_utils.get_param(gridLayer, output_type = 'array', fieldName = 'CY'
 
 ## Post-processing 
 
-The result may be visualized with an animated gif. The python script is avaiable [here](wiki/demo/demo_flopy_qgis_anim_gif.py).
+The result may be visualized with an animated gif. The python script is avaiable [here](demo/demo_flopy_qgis_anim_gif.py).
 
 ![image](https://github.com/apryet/Qgridder/wiki/fig/island_tide.gif)
 
