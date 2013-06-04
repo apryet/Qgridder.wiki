@@ -45,7 +45,7 @@ gridLayer = qgis.utils.iface.activeLayer()
 nrow, ncol =  qgridder_utils.get_rgrid_nrow_ncol(gridLayer)
 ```
 
-### Get delc, delr : 
+### Get delr, delc : 
 
 ```
 delr, delc = qgridder_utils.get_rgrid_delr_delc(gridLayer)
