@@ -14,7 +14,7 @@ There is no need to install an independent python distribution, Qgis contains it
 
 ## Grid construction
 
-Load "island.shp" and start the Qgridder plugin. From the Qgridder "Build New Grid" tab, select the layer "island" and click "Update Extents from layer". Set grid resolution to 50 m. Set the output path and click "Build grid". The grid is ready.
+In Qgis, load "island.shp" and start the Qgridder plugin. From the Qgridder "Build New Grid" tab, select the layer "island" and click "Update Extents from layer". Set grid resolution to 50 m. Set the output path and click "Build grid". The grid is ready.
 
 ## Grid numbering (optional) 
 
