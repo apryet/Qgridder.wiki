@@ -1,15 +1,18 @@
 ## Simple download 
 Download Qgridder as [zip archive](https://github.com/apryet/Qgridder/archive/master.zip)
+The installation then consists in copying the plugin directory
 
 ### Installation for Unix and OS X  :
-From the terminal, type : 
+
+From the terminal, go into the Qgridder directory you downloaded and type : 
 ```
-$ cd Qgridder
 $ make deploy
 ```
-### Installation for Windows  :
-Copy/Paste Qgridder to your plugin directory.
+If the make command is not available in your system, just copy paste the Qgridder plugin directory into ~/.qgis/python/plugins/
 
+### Installation for Windows  :
+
+Copy/Paste Qgridder to your plugin directory. See [this page](http://www.qgis.org/pyqgis-cookbook/plugins.html) for more details on the location of the qgis plugin directory on Windows.
 
 ## Fork the project
 
