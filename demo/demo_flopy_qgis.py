@@ -1,4 +1,4 @@
-# NOTE :  All these command must be executed from the Qgis Python Console 
+# NOTE :  All these commands must be executed from the Qgis Python Console 
 
 # Load python package
 import numpy as np 
@@ -17,7 +17,7 @@ from flopy2.modflow import *
 from flopy2.utils import *
 import qgridder_utils
 
-# set current directory for outpt files
+# set current directory for output files
 os.chdir('/Users/apryet/Programmes/flopy/test')
 
 # ------------ Preprocessing ------------
