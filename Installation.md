@@ -8,7 +8,7 @@ From the terminal, go into the Qgridder directory you downloaded and type :
 ```
 $ make deploy
 ```
-If the make command is not available in your system, just copy paste the Qgridder plugin directory into ~/.qgis/python/plugins/
+If the make command is not available in your system, just copy the Qgridder directory into ~/.qgis/python/plugins/
 
 ### Installation for Windows  :
 
