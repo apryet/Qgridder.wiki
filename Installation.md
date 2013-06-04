@@ -1,6 +1,6 @@
 ## Simple download 
 Download Qgridder as [zip archive](https://github.com/apryet/Qgridder/archive/master.zip)
-The installation then consists in copying the plugin directory
+The installation then consists in copying Qgridder directory in your Qgis plugin directory.
 
 ### Installation for Unix and OS X  :
 
