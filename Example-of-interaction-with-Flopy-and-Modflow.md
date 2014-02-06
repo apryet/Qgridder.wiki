@@ -5,7 +5,7 @@
 You can download the [dataset with python scripts](demo_flopy_qgis.zip) and follow the instructions below.
 
 ## Requirements  :
-* [Qgis 1.8](http://www.qgis.org/) 
+* [Qgis 1.8](http://www.qgis.org/) with Numpy and Matplotlib python packages
 * [Qgridder](Installation) 
 * [Flopy](http://code.google.com/p/flopy/) 
 * [The example dataset](demo_flopy_qgis.zip).
