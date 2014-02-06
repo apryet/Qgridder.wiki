@@ -6,7 +6,7 @@ The plugin is currently in its first phase of development. Your [comments and co
 
 To **install Qgridder**, see [installation instructions](wiki/Installation)
 
-To **explore the capabilities of Qgridder** as a modflow preprocessor visit the [example page](wiki/Example-of-interaction-with-Flopy-and-Modflow).
+To **explore the capabilities of Qgridder** as a modflow preprocessor visit the [example page](wiki/Example-of-interaction-with-Flopy-and-Modflow) and the [tutorial for steady state simulation](wiki/Tutorial-steady-state-simulation) 
 
 ## With this Qgis plugin, you can : 
 
